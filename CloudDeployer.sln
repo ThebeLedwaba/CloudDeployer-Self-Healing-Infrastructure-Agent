@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CloudDeployer.Agent", "CloudDeployer.Agent\CloudDeployer.Agent.csproj", "{93A1F880-0C8C-4535-83A6-842D59F448BC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CloudDeployer.Core", "CloudDeployer.Core\CloudDeployer.Core.csproj", "{132A0D31-930E-4636-9AAF-5D1674826B6B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{93A1F880-0C8C-4535-83A6-842D59F448BC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{93A1F880-0C8C-4535-83A6-842D59F448BC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{93A1F880-0C8C-4535-83A6-842D59F448BC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{93A1F880-0C8C-4535-83A6-842D59F448BC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{132A0D31-930E-4636-9AAF-5D1674826B6B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{132A0D31-930E-4636-9AAF-5D1674826B6B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{132A0D31-930E-4636-9AAF-5D1674826B6B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{132A0D31-930E-4636-9AAF-5D1674826B6B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
